@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Java
+target/
+*.class
+*.jar
+*.war
+*.log
+.mvn/
+!.mvn/wrapper/
+
+# H2 Database
+audit-service/data/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db

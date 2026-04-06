@@ -1,0 +1,15 @@
+{
+  "name": "pdg-slicer-service",
+  "version": "1.0.0",
+  "description": "Vue 3 AST code slicer service for PDG-LLM audit platform",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "@vue/compiler-sfc": "^3.4.0",
+    "fast-glob": "^3.3.2"
+  }
+}

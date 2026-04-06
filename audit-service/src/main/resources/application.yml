@@ -1,0 +1,26 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:h2:file:./data/audit-db
+    driver-class-name: org.h2.Driver
+    username: sa
+    password:
+  h2:
+    console:
+      enabled: true
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+slicer:
+  base-url: http://localhost:3000
+
+langchain4j:
+  ollama:
+    base-url: http://localhost:11434
+    model-name: qwen3.5-q4:latest
+    timeout: 120s
+    temperature: 0.2
